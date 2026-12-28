@@ -1,0 +1,51 @@
+/* Aster Theme — Canonical CSS Design Tokens
+   https://github.com/aster-theme/aster */
+
+:root {
+  color-scheme: light dark;
+
+  --aster-font: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Surfaces & neutrals */
+  --aster-bg:     light-dark(#ffffff, #191919);
+  --aster-pale:   light-dark(#f7f7f5, #202020);
+  --aster-soft:   light-dark(#f1f1ef, #2c2c2b);
+  --aster-rule:   light-dark(#e3e2de, #343433);
+  --aster-edge:   light-dark(#d3d2cd, #4a4a48);
+  --aster-ink:    light-dark(#37352f, #e6e5e2);
+  --aster-dim:    light-dark(#6f6e69, #a3a29d);
+  --aster-faint:  light-dark(#98968f, #73726e);
+
+  /* Blush & rose accent system */
+  --aster-btn:    #e6b3c0;
+  --aster-on:     #1f1d1a;
+  --aster-hot:    #cc7b91;
+  --aster-pick:   light-dark(#f7e4e9, #4d323b);
+  --aster-ring:   light-dark(#dfa3b3, #b27687);
+  --aster-tint:   light-dark(#faeef1, #33242a);
+  --aster-tab:    light-dark(#f6e3e8, #452c35);
+  --aster-tabink: light-dark(#8f3f57, #f0bccb);
+
+  /* Planet semantic hues */
+  --aster-blue:   light-dark(#337ea9, #7db1d3);
+  --aster-teal:   light-dark(#2f8f8a, #76b8b2);
+  --aster-green:  light-dark(#448361, #7fb596);
+  --aster-yellow: light-dark(#cb912f, #d9ac58);
+  --aster-orange: light-dark(#cf7020, #dfa06a);
+  --aster-red:    light-dark(#c4554d, #e0807a);
+  --aster-purple: light-dark(#8a66ad, #b79ad2);
+  --aster-pink:   light-dark(#c0567f, #e093ad);
+  --aster-slate:  light-dark(#5f7488, #9badbe);
+  --aster-brown:  light-dark(#94694f, #c3a08b);
+  --aster-steel:  light-dark(#6d83b0, #a4b4d6);
+
+  /* Status surfaces */
+  --aster-good:   light-dark(#448361, #6fb08d);
+  --aster-bad:    light-dark(#c4554d, #e0807a);
+  --aster-okbg:   light-dark(#e6f1ea, #24382d);
+  --aster-nobg:   light-dark(#f9e9e7, #432a28);
+  --aster-day:    light-dark(#fbf3db, #38311f);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"]  { color-scheme: dark; }

@@ -1,0 +1,99 @@
+{
+  "name": "Aster",
+  "version": "1.0.0",
+  "homepage": "https://github.com/aster-theme/aster",
+  "font": {
+    "primary": "JetBrains Mono",
+    "fallback": ["ui-monospace", "Cascadia Mono", "Consolas", "monospace"]
+  },
+  "flavors": {
+    "light": {
+      "name": "Aster Light",
+      "mode": "light",
+      "surfaces": {
+        "bg":    { "hex": "#ffffff", "rgb": [255, 255, 255], "role": "Primary canvas and editor background" },
+        "pale":  { "hex": "#f7f7f5", "rgb": [247, 247, 245], "role": "Sidebar, secondary surface, cards, code blocks" },
+        "soft":  { "hex": "#f1f1ef", "rgb": [241, 241, 239], "role": "Subtle pills, secondary buttons, hover fills" },
+        "rule":  { "hex": "#e3e2de", "rgb": [227, 226, 222], "role": "Hairline dividers and table rules" },
+        "edge":  { "hex": "#d3d2cd", "rgb": [211, 210, 205], "role": "Input borders, outlined buttons, card edges" }
+      },
+      "text": {
+        "ink":   { "hex": "#37352f", "rgb": [55, 53, 47],    "role": "Primary body and heading text" },
+        "dim":   { "hex": "#6f6e69", "rgb": [111, 110, 105], "role": "Muted labels, metadata, icons" },
+        "faint": { "hex": "#98968f", "rgb": [152, 150, 143], "role": "Subtle placeholders and inactive markers" },
+        "on":    { "hex": "#1f1d1a", "rgb": [31, 29, 26],    "role": "High-contrast ink on blush buttons" }
+      },
+      "accent": {
+        "btn":    { "hex": "#e6b3c0", "rgb": [230, 179, 192], "role": "Primary blush buttons, checked boxes, fills" },
+        "hot":    { "hex": "#cc7b91", "rgb": [204, 123, 145], "role": "Active rose focus rings, markers, progress bars" },
+        "pick":   { "hex": "#f7e4e9", "rgb": [247, 228, 233], "role": "Key-term highlights and active selections" },
+        "ring":   { "hex": "#dfa3b3", "rgb": [223, 163, 179], "role": "Selection rings and soft borders" },
+        "tint":   { "hex": "#faeef1", "rgb": [250, 238, 241], "role": "Hero banners, callouts, subtle rose surfaces" },
+        "tab":    { "hex": "#f6e3e8", "rgb": [246, 227, 232], "role": "Active navigation item pill" },
+        "tabink": { "hex": "#8f3f57", "rgb": [143, 63, 87],   "role": "Links, active tab labels, rose ink" }
+      },
+      "planets": {
+        "blue":   { "hex": "#337ea9", "rgb": [51, 126, 169] },
+        "teal":   { "hex": "#2f8f8a", "rgb": [47, 143, 138] },
+        "green":  { "hex": "#448361", "rgb": [68, 131, 97]  },
+        "yellow": { "hex": "#cb912f", "rgb": [203, 145, 47] },
+        "orange": { "hex": "#cf7020", "rgb": [207, 112, 32] },
+        "red":    { "hex": "#c4554d", "rgb": [196, 85, 77]  },
+        "purple": { "hex": "#8a66ad", "rgb": [138, 102, 173] },
+        "pink":   { "hex": "#c0567f", "rgb": [192, 86, 127] },
+        "slate":  { "hex": "#5f7488", "rgb": [95, 116, 136] },
+        "brown":  { "hex": "#94694f", "rgb": [148, 105, 79] },
+        "steel":  { "hex": "#6d83b0", "rgb": [109, 131, 176] }
+      },
+      "status": {
+        "good":   { "hex": "#448361", "bg": "#e6f1ea" },
+        "bad":    { "hex": "#c4554d", "bg": "#f9e9e7" },
+        "day":    { "hex": "#cb912f", "bg": "#fbf3db" }
+      }
+    },
+    "dark": {
+      "name": "Aster Dark",
+      "mode": "dark",
+      "surfaces": {
+        "bg":    { "hex": "#191919", "rgb": [25, 25, 25],    "role": "Primary canvas and editor background" },
+        "pale":  { "hex": "#202020", "rgb": [32, 32, 32],    "role": "Sidebar, secondary surface, cards, code blocks" },
+        "soft":  { "hex": "#2c2c2b", "rgb": [44, 44, 43],    "role": "Subtle pills, secondary buttons, hover fills" },
+        "rule":  { "hex": "#343433", "rgb": [52, 52, 51],    "role": "Hairline dividers and table rules" },
+        "edge":  { "hex": "#4a4a48", "rgb": [74, 74, 72],    "role": "Input borders, outlined buttons, card edges" }
+      },
+      "text": {
+        "ink":   { "hex": "#e6e5e2", "rgb": [230, 229, 226], "role": "Primary body and heading text" },
+        "dim":   { "hex": "#a3a29d", "rgb": [163, 162, 157], "role": "Muted labels, metadata, icons" },
+        "faint": { "hex": "#73726e", "rgb": [115, 114, 110], "role": "Subtle placeholders and inactive markers" },
+        "on":    { "hex": "#1f1d1a", "rgb": [31, 29, 26],    "role": "High-contrast ink on blush buttons" }
+      },
+      "accent": {
+        "btn":    { "hex": "#e6b3c0", "rgb": [230, 179, 192], "role": "Primary blush buttons, checked boxes, fills" },
+        "hot":    { "hex": "#cc7b91", "rgb": [204, 123, 145], "role": "Active rose focus rings, markers, progress bars" },
+        "pick":   { "hex": "#4d323b", "rgb": [77, 50, 59],    "role": "Key-term highlights and active selections" },
+        "ring":   { "hex": "#b27687", "rgb": [178, 118, 135], "role": "Selection rings and soft borders" },
+        "tint":   { "hex": "#33242a", "rgb": [51, 36, 42],    "role": "Hero banners, callouts, subtle rose surfaces" },
+        "tab":    { "hex": "#452c35", "rgb": [69, 44, 53],    "role": "Active navigation item pill" },
+        "tabink": { "hex": "#f0bccb", "rgb": [240, 188, 203], "role": "Links, active tab labels, rose ink" }
+      },
+      "planets": {
+        "blue":   { "hex": "#7db1d3", "rgb": [125, 177, 211] },
+        "teal":   { "hex": "#76b8b2", "rgb": [118, 184, 178] },
+        "green":  { "hex": "#7fb596", "rgb": [127, 181, 150] },
+        "yellow": { "hex": "#d9ac58", "rgb": [217, 172, 88]  },
+        "orange": { "hex": "#dfa06a", "rgb": [223, 160, 106] },
+        "red":    { "hex": "#e0807a", "rgb": [224, 128, 122] },
+        "purple": { "hex": "#b79ad2", "rgb": [183, 154, 210] },
+        "pink":   { "hex": "#e093ad", "rgb": [224, 147, 173] },
+        "slate":  { "hex": "#9badbe", "rgb": [155, 173, 190] },
+        "brown":  { "hex": "#c3a08b", "rgb": [195, 160, 139] },
+        "steel":  { "hex": "#a4b4d6", "rgb": [164, 180, 214] }
+      },
+      "status": {
+        "good":   { "hex": "#6fb08d", "bg": "#24382d" },
+        "bad":    { "hex": "#e0807a", "bg": "#432a28" },
+        "day":    { "hex": "#d9ac58", "bg": "#38311f" }
+      }
+    }
+  }
+}
