@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="Aster icon (light)">
+  <title>Aster</title>
+  <rect width="120" height="120" rx="28" fill="#e6b3c0"/>
+  <g transform="translate(60 60)">
+    <circle cx="-33" cy="-33" r="6" fill="#337ea9"/>
+    <circle cx="33" cy="-33" r="6" fill="#2f8f8a"/>
+    <circle cx="33" cy="33" r="6" fill="#cf7020"/>
+    <circle cx="-33" cy="33" r="6" fill="#8a66ad"/>
+    <path d="M0 -42 C5 -14 14 -5 42 0 C14 5 5 14 0 42 C-5 14 -14 5 -42 0 C-14 -5 -5 -14 0 -42 Z"
+          fill="#1f1d1a" stroke="#1f1d1a" stroke-width="5" stroke-linejoin="round"/>
+    <g stroke="#e6b3c0" stroke-width="2.7" stroke-linecap="round" fill="none">
+      <path d="M-7 -3v2.6M7 -3v2.6M-4.5 5.5q4.5 4.4 9 0"/>
+    </g>
+  </g>
+</svg>
