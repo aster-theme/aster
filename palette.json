@@ -49,6 +49,18 @@
         "good":   { "hex": "#448361", "bg": "#e6f1ea" },
         "bad":    { "hex": "#c4554d", "bg": "#f9e9e7" },
         "day":    { "hex": "#cb912f", "bg": "#fbf3db" }
+      },
+      "notionSubjects": {
+        "pink":      { "hex": "#c14c8a", "rgb": [193, 76, 138]  },
+        "blue":      { "hex": "#337ea9", "rgb": [51, 126, 169]  },
+        "green":     { "hex": "#448361", "rgb": [68, 131, 97]   },
+        "orange":    { "hex": "#d9730d", "rgb": [217, 115, 13]  },
+        "purple":    { "hex": "#9065b0", "rgb": [144, 101, 176] },
+        "red":       { "hex": "#d44c47", "rgb": [212, 76, 71]   },
+        "yellow":    { "hex": "#cb912f", "rgb": [203, 145, 47]  },
+        "brown":     { "hex": "#9f6b53", "rgb": [159, 107, 83]  },
+        "gray":      { "hex": "#a6a299", "rgb": [166, 162, 153] },
+        "lightgray": { "hex": "#c7c4bd", "rgb": [199, 196, 189] }
       }
     },
     "dark": {
@@ -93,6 +105,18 @@
         "good":   { "hex": "#6fb08d", "bg": "#24382d" },
         "bad":    { "hex": "#e0807a", "bg": "#432a28" },
         "day":    { "hex": "#d9ac58", "bg": "#38311f" }
+      },
+      "notionSubjects": {
+        "pink":      { "hex": "#e08bb6", "rgb": [224, 139, 182] },
+        "blue":      { "hex": "#7db1d3", "rgb": [125, 177, 211] },
+        "green":     { "hex": "#7fb596", "rgb": [127, 181, 150] },
+        "orange":    { "hex": "#e69b54", "rgb": [230, 155, 84]  },
+        "purple":    { "hex": "#b79ad2", "rgb": [183, 154, 210] },
+        "red":       { "hex": "#dc8a85", "rgb": [220, 138, 133] },
+        "yellow":    { "hex": "#d9ac58", "rgb": [217, 172, 88]  },
+        "brown":     { "hex": "#c3a08b", "rgb": [195, 160, 139] },
+        "gray":      { "hex": "#a3a19b", "rgb": [163, 161, 155] },
+        "lightgray": { "hex": "#7c7a75", "rgb": [124, 122, 117] }
       }
     }
   }

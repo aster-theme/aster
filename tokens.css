@@ -45,6 +45,18 @@
   --aster-okbg:   light-dark(#e6f1ea, #24382d);
   --aster-nobg:   light-dark(#f9e9e7, #432a28);
   --aster-day:    light-dark(#fbf3db, #38311f);
+
+  /* Notion 10-color subject dots (from Orbit & Comet) */
+  --aster-notion-pink:      light-dark(#c14c8a, #e08bb6);
+  --aster-notion-blue:      light-dark(#337ea9, #7db1d3);
+  --aster-notion-green:     light-dark(#448361, #7fb596);
+  --aster-notion-orange:    light-dark(#d9730d, #e69b54);
+  --aster-notion-purple:    light-dark(#9065b0, #b79ad2);
+  --aster-notion-red:       light-dark(#d44c47, #dc8a85);
+  --aster-notion-yellow:    light-dark(#cb912f, #d9ac58);
+  --aster-notion-brown:     light-dark(#9f6b53, #c3a08b);
+  --aster-notion-gray:      light-dark(#a6a299, #a3a19b);
+  --aster-notion-lightgray: light-dark(#c7c4bd, #7c7a75);
 }
 
 :root[data-theme="light"] { color-scheme: light; }
