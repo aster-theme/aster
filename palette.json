@@ -11,11 +11,12 @@
       "name": "Aster Light",
       "mode": "light",
       "surfaces": {
-        "bg":    { "hex": "#ffffff", "rgb": [255, 255, 255], "role": "Primary canvas and editor background" },
-        "pale":  { "hex": "#f7f7f5", "rgb": [247, 247, 245], "role": "Sidebar, secondary surface, cards, code blocks" },
-        "soft":  { "hex": "#f1f1ef", "rgb": [241, 241, 239], "role": "Subtle pills, secondary buttons, hover fills" },
-        "rule":  { "hex": "#e3e2de", "rgb": [227, 226, 222], "role": "Hairline dividers and table rules" },
-        "edge":  { "hex": "#d3d2cd", "rgb": [211, 210, 205], "role": "Input borders, outlined buttons, card edges" }
+        "bg":      { "hex": "#ffffff", "rgb": [255, 255, 255], "role": "Primary canvas and editor background" },
+        "pale":    { "hex": "#f7f7f5", "rgb": [247, 247, 245], "role": "Sidebar, secondary surface, cards, code blocks" },
+        "soft":    { "hex": "#f1f1ef", "rgb": [241, 241, 239], "role": "Subtle pills, secondary buttons, hover fills" },
+        "dayband": { "hex": "#ecebe8", "rgb": [236, 235, 232], "role": "Grouped date band and soft header strip" },
+        "rule":    { "hex": "#e3e2de", "rgb": [227, 226, 222], "role": "Hairline dividers and table rules" },
+        "edge":    { "hex": "#d3d2cd", "rgb": [211, 210, 205], "role": "Input borders, outlined buttons, card edges" }
       },
       "text": {
         "ink":   { "hex": "#37352f", "rgb": [55, 53, 47],    "role": "Primary body and heading text" },
@@ -32,23 +33,67 @@
         "tab":    { "hex": "#f6e3e8", "rgb": [246, 227, 232], "role": "Active navigation item pill" },
         "tabink": { "hex": "#8f3f57", "rgb": [143, 63, 87],   "role": "Links, active tab labels, rose ink" }
       },
+      "pastels": {
+        "blush":    { "hex": "#faeef1", "rgb": [250, 238, 241], "role": "Soft rose card & callout tint" },
+        "petal":    { "hex": "#f4dbe1", "rgb": [244, 219, 225], "role": "Light blush pill / mild positive tint" },
+        "sky":      { "hex": "#e7f3f8", "rgb": [231, 243, 248], "role": "Soft blue card & fatigue / study tint" },
+        "mist":     { "hex": "#d4dfea", "rgb": [212, 223, 234], "role": "Soft ice-blue secondary tint" },
+        "seafoam":  { "hex": "#eaf4f3", "rgb": [234, 244, 243], "role": "Soft teal card & tip tint" },
+        "sage":     { "hex": "#e6f1ea", "rgb": [230, 241, 234], "role": "Soft green success & completed surface" },
+        "mint":     { "hex": "#dcebdf", "rgb": [220, 235, 223], "role": "Highlighted green summary card" },
+        "cream":    { "hex": "#fbf3db", "rgb": [251, 243, 219], "role": "Warm yellow day-card & energy tint" },
+        "sunbeam":  { "hex": "#fff8d6", "rgb": [255, 248, 214], "role": "Bright butter-yellow important callout surface" },
+        "peach":    { "hex": "#fbecdd", "rgb": [251, 236, 221], "role": "Soft orange exam / warning tint" },
+        "coral":    { "hex": "#fdebec", "rgb": [253, 235, 236], "role": "Soft red alert / irritability tint" },
+        "clay":     { "hex": "#f9e9e7", "rgb": [249, 233, 231], "role": "Danger / destructive pill surface" },
+        "lavender": { "hex": "#f1edfa", "rgb": [241, 237, 250], "role": "Soft sleep / lavender card surface" },
+        "lilac":    { "hex": "#b3a0dc", "rgb": [179, 160, 220], "role": "Mid lavender sleep bar" },
+        "iris":     { "hex": "#8a74b8", "rgb": [138, 116, 184], "role": "Deep lavender sleep accent" },
+        "sand":     { "hex": "#f5efe9", "rgb": [245, 239, 233], "role": "Warm mocha quote & cite surface" },
+        "steelbg":  { "hex": "#edf1f7", "rgb": [237, 241, 247], "role": "Soft periwinkle note & info surface" },
+        "slatebg":  { "hex": "#f1f3f5", "rgb": [241, 243, 245], "role": "Cool slate abstract & summary surface" },
+        "cycle":    { "hex": "#e3b7c4", "rgb": [227, 183, 196], "role": "Soft cycle / flow bar" }
+      },
+      "colorFeels": {
+        "mist": {
+          "love": "#b56178", "rose": "#cc7b91", "gold": "#c79244",
+          "pine": "#5d87a4", "foam": "#458a85", "iris": "#8a74b8", "sage": "#448361"
+        },
+        "gleam": {
+          "love": "#d4507a", "rose": "#e06d94", "gold": "#e0932b",
+          "pine": "#2e8bc0", "foam": "#269e94", "iris": "#8f62d4", "sage": "#2e9968", "tabink": "#b83b68"
+        }
+      },
+      "moodScale": {
+        "m0": { "hex": "#7fa0c4", "role": "Coolest blue (low)" },
+        "m1": { "hex": "#9cb6d2", "role": "Powder blue" },
+        "m2": { "hex": "#b9cce0", "role": "Mist blue" },
+        "m3": { "hex": "#d4dfea", "role": "Ice blue" },
+        "m4": { "hex": "#e3e2de", "role": "Neutral midpoint" },
+        "m5": { "hex": "#f4dbe1", "role": "Petal blush" },
+        "m6": { "hex": "#eabdc8", "role": "Soft rose" },
+        "m7": { "hex": "#db9cad", "role": "Dusty rose" },
+        "m8": { "hex": "#cc7b91", "role": "Warmest rose (high)" }
+      },
       "planets": {
         "blue":   { "hex": "#337ea9", "rgb": [51, 126, 169] },
         "teal":   { "hex": "#2f8f8a", "rgb": [47, 143, 138] },
         "green":  { "hex": "#448361", "rgb": [68, 131, 97]  },
         "yellow": { "hex": "#cb912f", "rgb": [203, 145, 47] },
+        "sun":    { "hex": "#e5a812", "rgb": [229, 168, 18] },
         "orange": { "hex": "#cf7020", "rgb": [207, 112, 32] },
         "red":    { "hex": "#c4554d", "rgb": [196, 85, 77]  },
         "purple": { "hex": "#8a66ad", "rgb": [138, 102, 173] },
         "pink":   { "hex": "#c0567f", "rgb": [192, 86, 127] },
         "slate":  { "hex": "#5f7488", "rgb": [95, 116, 136] },
         "brown":  { "hex": "#94694f", "rgb": [148, 105, 79] },
-        "steel":  { "hex": "#6d83b0", "rgb": [109, 131, 176] }
+        "steel":  { "hex": "#6d83b0", "rgb": [109, 131, 176] },
+        "gray":   { "hex": "#85837d", "rgb": [133, 131, 125] }
       },
       "status": {
-        "good":   { "hex": "#448361", "bg": "#e6f1ea" },
-        "bad":    { "hex": "#c4554d", "bg": "#f9e9e7" },
-        "day":    { "hex": "#cb912f", "bg": "#fbf3db" }
+        "good": { "hex": "#448361", "bg": "#e6f1ea" },
+        "bad":  { "hex": "#c4554d", "bg": "#f9e9e7" },
+        "day":  { "hex": "#cb912f", "bg": "#fbf3db" }
       },
       "notionSubjects": {
         "pink":      { "hex": "#c14c8a", "rgb": [193, 76, 138]  },
@@ -67,11 +112,12 @@
       "name": "Aster Dark",
       "mode": "dark",
       "surfaces": {
-        "bg":    { "hex": "#191919", "rgb": [25, 25, 25],    "role": "Primary canvas and editor background" },
-        "pale":  { "hex": "#202020", "rgb": [32, 32, 32],    "role": "Sidebar, secondary surface, cards, code blocks" },
-        "soft":  { "hex": "#2c2c2b", "rgb": [44, 44, 43],    "role": "Subtle pills, secondary buttons, hover fills" },
-        "rule":  { "hex": "#343433", "rgb": [52, 52, 51],    "role": "Hairline dividers and table rules" },
-        "edge":  { "hex": "#4a4a48", "rgb": [74, 74, 72],    "role": "Input borders, outlined buttons, card edges" }
+        "bg":      { "hex": "#191919", "rgb": [25, 25, 25],    "role": "Primary canvas and editor background" },
+        "pale":    { "hex": "#202020", "rgb": [32, 32, 32],    "role": "Sidebar, secondary surface, cards, code blocks" },
+        "soft":    { "hex": "#2c2c2b", "rgb": [44, 44, 43],    "role": "Subtle pills, secondary buttons, hover fills" },
+        "dayband": { "hex": "#30302e", "rgb": [48, 48, 46],    "role": "Grouped date band and soft header strip" },
+        "rule":    { "hex": "#343433", "rgb": [52, 52, 51],    "role": "Hairline dividers and table rules" },
+        "edge":    { "hex": "#4a4a48", "rgb": [74, 74, 72],    "role": "Input borders, outlined buttons, card edges" }
       },
       "text": {
         "ink":   { "hex": "#e6e5e2", "rgb": [230, 229, 226], "role": "Primary body and heading text" },
@@ -88,23 +134,67 @@
         "tab":    { "hex": "#452c35", "rgb": [69, 44, 53],    "role": "Active navigation item pill" },
         "tabink": { "hex": "#f0bccb", "rgb": [240, 188, 203], "role": "Links, active tab labels, rose ink" }
       },
+      "pastels": {
+        "blush":    { "hex": "#33242a", "rgb": [51, 36, 42],   "role": "Soft rose card & callout tint" },
+        "petal":    { "hex": "#452c35", "rgb": [69, 44, 53],   "role": "Dark blush pill tint" },
+        "sky":      { "hex": "#1d333e", "rgb": [29, 51, 62],   "role": "Soft blue card & fatigue / study tint" },
+        "mist":     { "hex": "#283540", "rgb": [40, 53, 64],   "role": "Soft slate-blue secondary tint" },
+        "seafoam":  { "hex": "#1c2d2c", "rgb": [28, 45, 44],   "role": "Soft teal card & tip tint" },
+        "sage":     { "hex": "#24382d", "rgb": [36, 56, 45],   "role": "Soft green success & completed surface" },
+        "mint":     { "hex": "#25382d", "rgb": [37, 56, 45],   "role": "Highlighted green summary card" },
+        "cream":    { "hex": "#38311f", "rgb": [56, 49, 31],   "role": "Warm amber day-card & energy tint" },
+        "sunbeam":  { "hex": "#3b3316", "rgb": [59, 51, 22],   "role": "Bright golden-yellow important callout surface" },
+        "peach":    { "hex": "#402d20", "rgb": [64, 45, 32],   "role": "Soft orange exam / warning tint" },
+        "coral":    { "hex": "#43292a", "rgb": [67, 41, 42],   "role": "Soft red alert / irritability tint" },
+        "clay":     { "hex": "#432a28", "rgb": [67, 42, 40],   "role": "Danger / destructive pill surface" },
+        "lavender": { "hex": "#2c2738", "rgb": [44, 39, 56],   "role": "Soft sleep / lavender card surface" },
+        "lilac":    { "hex": "#7866a8", "rgb": [120, 102, 168], "role": "Mid lavender sleep bar" },
+        "iris":     { "hex": "#bdaae2", "rgb": [189, 170, 226], "role": "Bright lavender sleep accent" },
+        "sand":     { "hex": "#2e2722", "rgb": [46, 39, 34],    "role": "Warm mocha quote & cite surface" },
+        "steelbg":  { "hex": "#222833", "rgb": [34, 40, 51],    "role": "Soft periwinkle note & info surface" },
+        "slatebg":  { "hex": "#25282c", "rgb": [37, 40, 44],    "role": "Cool slate abstract & summary surface" },
+        "cycle":    { "hex": "#7d4a5b", "rgb": [125, 74, 91],   "role": "Soft cycle / flow bar" }
+      },
+      "colorFeels": {
+        "mist": {
+          "love": "#e6b3c0", "rose": "#db9cad", "gold": "#dfb97c",
+          "pine": "#8fb4cf", "foam": "#86c2bc", "iris": "#bdaae2", "sage": "#7fb596"
+        },
+        "gleam": {
+          "love": "#ff9eb8", "rose": "#f58eb2", "gold": "#f6c46a",
+          "pine": "#6ec4f2", "foam": "#66d9ce", "iris": "#c9a6ff", "sage": "#7adca8", "tabink": "#ffb3c9"
+        }
+      },
+      "moodScale": {
+        "m0": { "hex": "#54789d", "role": "Coolest blue (low)" },
+        "m1": { "hex": "#4f6f8f", "role": "Slate blue" },
+        "m2": { "hex": "#4c657e", "role": "Dusk blue" },
+        "m3": { "hex": "#50606f", "role": "Mist slate" },
+        "m4": { "hex": "#5c5b58", "role": "Neutral midpoint" },
+        "m5": { "hex": "#6b545c", "role": "Muted plum" },
+        "m6": { "hex": "#7c5666", "role": "Soft berry" },
+        "m7": { "hex": "#905d6f", "role": "Dusty rose" },
+        "m8": { "hex": "#a4637a", "role": "Warmest rose (high)" }
+      },
       "planets": {
         "blue":   { "hex": "#7db1d3", "rgb": [125, 177, 211] },
         "teal":   { "hex": "#76b8b2", "rgb": [118, 184, 178] },
         "green":  { "hex": "#7fb596", "rgb": [127, 181, 150] },
         "yellow": { "hex": "#d9ac58", "rgb": [217, 172, 88]  },
+        "sun":    { "hex": "#ffd859", "rgb": [255, 216, 89]  },
         "orange": { "hex": "#dfa06a", "rgb": [223, 160, 106] },
         "red":    { "hex": "#e0807a", "rgb": [224, 128, 122] },
         "purple": { "hex": "#b79ad2", "rgb": [183, 154, 210] },
         "pink":   { "hex": "#e093ad", "rgb": [224, 147, 173] },
         "slate":  { "hex": "#9badbe", "rgb": [155, 173, 190] },
         "brown":  { "hex": "#c3a08b", "rgb": [195, 160, 139] },
-        "steel":  { "hex": "#a4b4d6", "rgb": [164, 180, 214] }
+        "steel":  { "hex": "#a4b4d6", "rgb": [164, 180, 214] },
+        "gray":   { "hex": "#a3a19b", "rgb": [163, 161, 155] }
       },
       "status": {
-        "good":   { "hex": "#6fb08d", "bg": "#24382d" },
-        "bad":    { "hex": "#e0807a", "bg": "#432a28" },
-        "day":    { "hex": "#d9ac58", "bg": "#38311f" }
+        "good": { "hex": "#6fb08d", "bg": "#24382d" },
+        "bad":  { "hex": "#e0807a", "bg": "#432a28" },
+        "day":  { "hex": "#d9ac58", "bg": "#38311f" }
       },
       "notionSubjects": {
         "pink":      { "hex": "#e08bb6", "rgb": [224, 139, 182] },

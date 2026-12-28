@@ -7,14 +7,15 @@
   --aster-font: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
 
   /* Surfaces & neutrals */
-  --aster-bg:     light-dark(#ffffff, #191919);
-  --aster-pale:   light-dark(#f7f7f5, #202020);
-  --aster-soft:   light-dark(#f1f1ef, #2c2c2b);
-  --aster-rule:   light-dark(#e3e2de, #343433);
-  --aster-edge:   light-dark(#d3d2cd, #4a4a48);
-  --aster-ink:    light-dark(#37352f, #e6e5e2);
-  --aster-dim:    light-dark(#6f6e69, #a3a29d);
-  --aster-faint:  light-dark(#98968f, #73726e);
+  --aster-bg:      light-dark(#ffffff, #191919);
+  --aster-pale:    light-dark(#f7f7f5, #202020);
+  --aster-soft:    light-dark(#f1f1ef, #2c2c2b);
+  --aster-dayband: light-dark(#ecebe8, #30302e);
+  --aster-rule:    light-dark(#e3e2de, #343433);
+  --aster-edge:    light-dark(#d3d2cd, #4a4a48);
+  --aster-ink:     light-dark(#37352f, #e6e5e2);
+  --aster-dim:     light-dark(#6f6e69, #a3a29d);
+  --aster-faint:   light-dark(#98968f, #73726e);
 
   /* Blush & rose accent system */
   --aster-btn:    #e6b3c0;
@@ -26,11 +27,41 @@
   --aster-tab:    light-dark(#f6e3e8, #452c35);
   --aster-tabink: light-dark(#8f3f57, #f0bccb);
 
+  /* Soft pastel surfaces & Orbit tints */
+  --aster-pastel-blush:    light-dark(#faeef1, #33242a);
+  --aster-pastel-petal:    light-dark(#f4dbe1, #452c35);
+  --aster-pastel-sky:      light-dark(#e7f3f8, #1d333e);
+  --aster-pastel-mist:     light-dark(#d4dfea, #283540);
+  --aster-pastel-seafoam:  light-dark(#eaf4f3, #1c2d2c);
+  --aster-pastel-sage:     light-dark(#e6f1ea, #24382d);
+  --aster-pastel-mint:     light-dark(#dcebdf, #25382d);
+  --aster-pastel-cream:    light-dark(#fbf3db, #38311f);
+  --aster-pastel-sunbeam:  light-dark(#fff8d6, #3b3316);
+  --aster-pastel-peach:    light-dark(#fbecdd, #402d20);
+  --aster-pastel-coral:    light-dark(#fdebec, #43292a);
+  --aster-pastel-clay:     light-dark(#f9e9e7, #432a28);
+  --aster-pastel-lavender: light-dark(#f1edfa, #2c2738);
+  --aster-sleep-mid:       light-dark(#b3a0dc, #7866a8);
+  --aster-sleep-deep:      light-dark(#8a74b8, #bdaae2);
+  --aster-cycle-soft:      light-dark(#e3b7c4, #7d4a5b);
+
+  /* Orbit 9-step Mood Gradient Scale (m0 cool blue -> m4 neutral -> m8 warm rose) */
+  --aster-m0: light-dark(#7fa0c4, #54789d);
+  --aster-m1: light-dark(#9cb6d2, #4f6f8f);
+  --aster-m2: light-dark(#b9cce0, #4c657e);
+  --aster-m3: light-dark(#d4dfea, #50606f);
+  --aster-m4: light-dark(#e3e2de, #5c5b58);
+  --aster-m5: light-dark(#f4dbe1, #6b545c);
+  --aster-m6: light-dark(#eabdc8, #7c5666);
+  --aster-m7: light-dark(#db9cad, #905d6f);
+  --aster-m8: light-dark(#cc7b91, #a4637a);
+
   /* Planet semantic hues */
   --aster-blue:   light-dark(#337ea9, #7db1d3);
   --aster-teal:   light-dark(#2f8f8a, #76b8b2);
   --aster-green:  light-dark(#448361, #7fb596);
   --aster-yellow: light-dark(#cb912f, #d9ac58);
+  --aster-sun:    light-dark(#e5a812, #ffd859);
   --aster-orange: light-dark(#cf7020, #dfa06a);
   --aster-red:    light-dark(#c4554d, #e0807a);
   --aster-purple: light-dark(#8a66ad, #b79ad2);
@@ -40,11 +71,11 @@
   --aster-steel:  light-dark(#6d83b0, #a4b4d6);
 
   /* Status surfaces */
-  --aster-good:   light-dark(#448361, #6fb08d);
-  --aster-bad:    light-dark(#c4554d, #e0807a);
-  --aster-okbg:   light-dark(#e6f1ea, #24382d);
-  --aster-nobg:   light-dark(#f9e9e7, #432a28);
-  --aster-day:    light-dark(#fbf3db, #38311f);
+  --aster-good: light-dark(#448361, #6fb08d);
+  --aster-bad:  light-dark(#c4554d, #e0807a);
+  --aster-okbg: light-dark(#e6f1ea, #24382d);
+  --aster-nobg: light-dark(#f9e9e7, #432a28);
+  --aster-day:  light-dark(#fbf3db, #38311f);
 
   /* Notion 10-color subject dots (from Orbit & Comet) */
   --aster-notion-pink:      light-dark(#c14c8a, #e08bb6);
