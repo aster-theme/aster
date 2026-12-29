@@ -1,37 +1,182 @@
 {
   "name": "Aster",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "homepage": "https://github.com/aster-theme/aster",
-  "font": {
-    "primary": "JetBrains Mono",
-    "fallback": ["ui-monospace", "Cascadia Mono", "Consolas", "monospace"]
+  "defaults": {
+    "surface": "petal",
+    "colorFeel": "mist",
+    "highlight": "rose"
+  },
+  "typography": {
+    "ui": ["Inter", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
+    "reading": ["Inter", "Lexend", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],
+    "mono": ["JetBrains Mono", "ui-monospace", "Cascadia Mono", "Consolas", "monospace"]
+  },
+  "surfacePairs": {
+    "petal": {
+      "name": "Petal & Velvet",
+      "default": true,
+      "description": "Warm airy blush porcelain (Light) paired with deep plum-velvet (Dark).",
+      "light": {
+        "name": "Petal",
+        "frame":   { "hex": "#f7efed", "rgb": [247, 239, 237] },
+        "bg":      { "hex": "#fffdfc", "rgb": [255, 253, 252] },
+        "pale":    { "hex": "#fcf7f6", "rgb": [252, 247, 246] },
+        "soft":    { "hex": "#f9f3f2", "rgb": [249, 243, 242] },
+        "dayband": { "hex": "#f7efed", "rgb": [247, 239, 237] },
+        "rule":    { "hex": "#efe5e3", "rgb": [239, 229, 227] },
+        "edge":    { "hex": "#e3d5d2", "rgb": [227, 213, 210] },
+        "ink":     { "hex": "#453b40", "rgb": [69, 59, 64]    },
+        "dim":     { "hex": "#7c7076", "rgb": [124, 112, 118] },
+        "faint":   { "hex": "#a3969c", "rgb": [163, 150, 156] }
+      },
+      "dark": {
+        "name": "Velvet",
+        "frame":   { "hex": "#171118", "rgb": [23, 17, 24]    },
+        "bg":      { "hex": "#1f1820", "rgb": [31, 24, 32]    },
+        "pale":    { "hex": "#281f2a", "rgb": [40, 31, 42]    },
+        "soft":    { "hex": "#332736", "rgb": [51, 39, 54]    },
+        "dayband": { "hex": "#392c3c", "rgb": [57, 44, 60]    },
+        "rule":    { "hex": "#433447", "rgb": [67, 52, 71]    },
+        "edge":    { "hex": "#59455e", "rgb": [89, 69, 94]    },
+        "ink":     { "hex": "#eee3ec", "rgb": [238, 227, 236] },
+        "dim":     { "hex": "#a896a6", "rgb": [168, 150, 166] },
+        "faint":   { "hex": "#7b6b79", "rgb": [123, 107, 121] }
+      }
+    },
+    "cloud": {
+      "name": "Cloud & Midnight",
+      "description": "Airy warm off-white (Light) paired with soft twilight indigo (Dark).",
+      "light": {
+        "name": "Cloud",
+        "frame":   { "hex": "#efeae2", "rgb": [239, 234, 226] },
+        "bg":      { "hex": "#fffdf9", "rgb": [255, 253, 249] },
+        "pale":    { "hex": "#f7f3ed", "rgb": [247, 243, 237] },
+        "soft":    { "hex": "#f3eee7", "rgb": [243, 238, 231] },
+        "dayband": { "hex": "#efeae2", "rgb": [239, 234, 226] },
+        "rule":    { "hex": "#e7e0d8", "rgb": [231, 224, 216] },
+        "edge":    { "hex": "#d9d0c6", "rgb": [217, 208, 198] },
+        "ink":     { "hex": "#423c47", "rgb": [66, 60, 71]    },
+        "dim":     { "hex": "#78727f", "rgb": [120, 114, 127] },
+        "faint":   { "hex": "#9d96a5", "rgb": [157, 150, 165] }
+      },
+      "dark": {
+        "name": "Midnight",
+        "frame":   { "hex": "#12141c", "rgb": [18, 20, 28]    },
+        "bg":      { "hex": "#181a24", "rgb": [24, 26, 36]    },
+        "pale":    { "hex": "#202330", "rgb": [32, 35, 48]    },
+        "soft":    { "hex": "#282c3c", "rgb": [40, 44, 60]    },
+        "dayband": { "hex": "#2d3245", "rgb": [45, 50, 69]    },
+        "rule":    { "hex": "#34394d", "rgb": [52, 57, 77]    },
+        "edge":    { "hex": "#464d66", "rgb": [70, 77, 102]   },
+        "ink":     { "hex": "#e3e6f2", "rgb": [227, 230, 242] },
+        "dim":     { "hex": "#949bb5", "rgb": [148, 155, 181] },
+        "faint":   { "hex": "#6c738c", "rgb": [108, 115, 140] }
+      }
+    },
+    "oat": {
+      "name": "Oat & Umber",
+      "description": "Warm almond linen (Light) paired with earthy dark umber (Dark).",
+      "light": {
+        "name": "Oat",
+        "frame":   { "hex": "#e7e0d4", "rgb": [231, 224, 212] },
+        "bg":      { "hex": "#f9f6f0", "rgb": [249, 246, 240] },
+        "pale":    { "hex": "#f1ece3", "rgb": [241, 236, 227] },
+        "soft":    { "hex": "#ece6dc", "rgb": [236, 230, 220] },
+        "dayband": { "hex": "#e7e0d4", "rgb": [231, 224, 212] },
+        "rule":    { "hex": "#ded6c9", "rgb": [222, 214, 201] },
+        "edge":    { "hex": "#cec4b5", "rgb": [206, 196, 181] },
+        "ink":     { "hex": "#3f3b35", "rgb": [63, 59, 53]    },
+        "dim":     { "hex": "#756f66", "rgb": [117, 111, 102] },
+        "faint":   { "hex": "#999288", "rgb": [153, 146, 136] }
+      },
+      "dark": {
+        "name": "Umber",
+        "frame":   { "hex": "#141210", "rgb": [20, 18, 16]    },
+        "bg":      { "hex": "#1b1917", "rgb": [27, 25, 23]    },
+        "pale":    { "hex": "#24211e", "rgb": [36, 33, 30]    },
+        "soft":    { "hex": "#2e2a26", "rgb": [46, 42, 38]    },
+        "dayband": { "hex": "#34302b", "rgb": [52, 48, 43]    },
+        "rule":    { "hex": "#3d3833", "rgb": [61, 56, 51]    },
+        "edge":    { "hex": "#524b44", "rgb": [82, 75, 68]    },
+        "ink":     { "hex": "#e8e4de", "rgb": [232, 228, 222] },
+        "dim":     { "hex": "#a19a91", "rgb": [161, 154, 145] },
+        "faint":   { "hex": "#756f68", "rgb": [117, 111, 104] }
+      }
+    },
+    "paper": {
+      "name": "Paper & Charcoal",
+      "description": "Original Orbit & Comet crisp white paper (Light) paired with warm charcoal (Dark).",
+      "light": {
+        "name": "Paper",
+        "frame":   { "hex": "#f1f1ef", "rgb": [241, 241, 239] },
+        "bg":      { "hex": "#ffffff", "rgb": [255, 255, 255] },
+        "pale":    { "hex": "#f7f7f5", "rgb": [247, 247, 245] },
+        "soft":    { "hex": "#f1f1ef", "rgb": [241, 241, 239] },
+        "dayband": { "hex": "#ecebe8", "rgb": [236, 235, 232] },
+        "rule":    { "hex": "#e3e2de", "rgb": [227, 226, 222] },
+        "edge":    { "hex": "#d3d2cd", "rgb": [211, 210, 205] },
+        "ink":     { "hex": "#37352f", "rgb": [55, 53, 47]    },
+        "dim":     { "hex": "#6f6e69", "rgb": [111, 110, 105] },
+        "faint":   { "hex": "#98968f", "rgb": [152, 150, 143] }
+      },
+      "dark": {
+        "name": "Charcoal",
+        "frame":   { "hex": "#131312", "rgb": [19, 19, 18]    },
+        "bg":      { "hex": "#1c1c1b", "rgb": [28, 28, 27]    },
+        "pale":    { "hex": "#222221", "rgb": [34, 34, 33]    },
+        "soft":    { "hex": "#2c2c2b", "rgb": [44, 44, 43]    },
+        "dayband": { "hex": "#30302e", "rgb": [48, 48, 46]    },
+        "rule":    { "hex": "#343433", "rgb": [52, 52, 51]    },
+        "edge":    { "hex": "#4a4a48", "rgb": [74, 74, 72]    },
+        "ink":     { "hex": "#e6e5e2", "rgb": [230, 229, 226] },
+        "dim":     { "hex": "#a3a29d", "rgb": [163, 162, 157] },
+        "faint":   { "hex": "#73726e", "rgb": [115, 114, 110] }
+      }
+    }
   },
   "flavors": {
     "light": {
-      "name": "Aster Light",
+      "name": "Aster Light (Petal)",
       "mode": "light",
       "surfaces": {
-        "bg":      { "hex": "#ffffff", "rgb": [255, 255, 255], "role": "Primary canvas and editor background" },
-        "pale":    { "hex": "#f7f7f5", "rgb": [247, 247, 245], "role": "Sidebar, secondary surface, cards, code blocks" },
-        "soft":    { "hex": "#f1f1ef", "rgb": [241, 241, 239], "role": "Subtle pills, secondary buttons, hover fills" },
-        "dayband": { "hex": "#ecebe8", "rgb": [236, 235, 232], "role": "Grouped date band and soft header strip" },
-        "rule":    { "hex": "#e3e2de", "rgb": [227, 226, 222], "role": "Hairline dividers and table rules" },
-        "edge":    { "hex": "#d3d2cd", "rgb": [211, 210, 205], "role": "Input borders, outlined buttons, card edges" }
+        "frame":   { "hex": "#f7efed", "rgb": [247, 239, 237], "role": "Workspace frame & outer canvas" },
+        "bg":      { "hex": "#fffdfc", "rgb": [255, 253, 252], "role": "Primary canvas and editor background" },
+        "pale":    { "hex": "#fcf7f6", "rgb": [252, 247, 246], "role": "Sidebar, secondary surface, cards, code blocks" },
+        "soft":    { "hex": "#f9f3f2", "rgb": [249, 243, 242], "role": "Subtle pills, alternating table rows, hover fills" },
+        "dayband": { "hex": "#f7efed", "rgb": [247, 239, 237], "role": "Grouped date band and soft header strip" },
+        "rule":    { "hex": "#efe5e3", "rgb": [239, 229, 227], "role": "Hairline dividers and dotted paper grid" },
+        "edge":    { "hex": "#e3d5d2", "rgb": [227, 213, 210], "role": "Input borders, table outlines, card edges" }
       },
       "text": {
-        "ink":   { "hex": "#37352f", "rgb": [55, 53, 47],    "role": "Primary body and heading text" },
-        "dim":   { "hex": "#6f6e69", "rgb": [111, 110, 105], "role": "Muted labels, metadata, icons" },
-        "faint": { "hex": "#98968f", "rgb": [152, 150, 143], "role": "Subtle placeholders and inactive markers" },
+        "ink":   { "hex": "#453b40", "rgb": [69, 59, 64],    "role": "Primary body and heading text" },
+        "dim":   { "hex": "#7c7076", "rgb": [124, 112, 118], "role": "Muted labels, metadata, icons" },
+        "faint": { "hex": "#a3969c", "rgb": [163, 150, 156], "role": "Subtle placeholders and inactive markers" },
         "on":    { "hex": "#1f1d1a", "rgb": [31, 29, 26],    "role": "High-contrast ink on blush buttons" }
       },
       "accent": {
         "btn":    { "hex": "#e6b3c0", "rgb": [230, 179, 192], "role": "Primary blush buttons, checked boxes, fills" },
         "hot":    { "hex": "#cc7b91", "rgb": [204, 123, 145], "role": "Active rose focus rings, markers, progress bars" },
-        "pick":   { "hex": "#f7e4e9", "rgb": [247, 228, 233], "role": "Key-term highlights and active selections" },
+        "pick":   { "hex": "#f7e4e9", "rgb": [247, 228, 233], "role": "Key-term highlights, table headers, selections" },
         "ring":   { "hex": "#dfa3b3", "rgb": [223, 163, 179], "role": "Selection rings and soft borders" },
         "tint":   { "hex": "#faeef1", "rgb": [250, 238, 241], "role": "Hero banners, callouts, subtle rose surfaces" },
         "tab":    { "hex": "#f6e3e8", "rgb": [246, 227, 232], "role": "Active navigation item pill" },
         "tabink": { "hex": "#8f3f57", "rgb": [143, 63, 87],   "role": "Links, active tab labels, rose ink" }
+      },
+      "highlights": {
+        "rose":   { "hex": "#f7e4e9", "rgb": [247, 228, 233], "name": "Blush Rose" },
+        "yellow": { "hex": "#fff0b8", "rgb": [255, 240, 184], "name": "Sunbeam Yellow" },
+        "peach":  { "hex": "#fce2c7", "rgb": [252, 226, 199], "name": "Warm Peach" },
+        "green":  { "hex": "#d7ecd9", "rgb": [215, 236, 217], "name": "Sage Mint" },
+        "teal":   { "hex": "#d4eeec", "rgb": [212, 238, 236], "name": "Seafoam Teal" },
+        "blue":   { "hex": "#d6eaf7", "rgb": [214, 234, 247], "name": "Sky Blue" },
+        "purple": { "hex": "#e5dcf8", "rgb": [229, 220, 248], "name": "Sleep Lavender" }
+      },
+      "haloPills": {
+        "h2": { "bg": "#f5dce3", "ink": "#a84866" },
+        "h3": { "bg": "#f8e8c4", "ink": "#9e6b1d" },
+        "h4": { "bg": "#d7ebf6", "ink": "#2b6b92" },
+        "h5": { "bg": "#e6def7", "ink": "#6f54a3" }
       },
       "pastels": {
         "blush":    { "hex": "#faeef1", "rgb": [250, 238, 241], "role": "Soft rose card & callout tint" },
@@ -51,7 +196,7 @@
         "iris":     { "hex": "#8a74b8", "rgb": [138, 116, 184], "role": "Deep lavender sleep accent" },
         "sand":     { "hex": "#f5efe9", "rgb": [245, 239, 233], "role": "Warm mocha quote & cite surface" },
         "steelbg":  { "hex": "#edf1f7", "rgb": [237, 241, 247], "role": "Soft periwinkle note & info surface" },
-        "slatebg":  { "hex": "#f1f3f5", "rgb": [241, 243, 245], "role": "Cool slate abstract & summary surface" },
+        "slatebg":  { "hex": "#f2f1f4", "rgb": [242, 241, 244], "role": "Cool slate abstract & summary surface" },
         "cycle":    { "hex": "#e3b7c4", "rgb": [227, 183, 196], "role": "Soft cycle / flow bar" }
       },
       "colorFeels": {
@@ -109,20 +254,21 @@
       }
     },
     "dark": {
-      "name": "Aster Dark",
+      "name": "Aster Dark (Velvet)",
       "mode": "dark",
       "surfaces": {
-        "bg":      { "hex": "#191919", "rgb": [25, 25, 25],    "role": "Primary canvas and editor background" },
-        "pale":    { "hex": "#202020", "rgb": [32, 32, 32],    "role": "Sidebar, secondary surface, cards, code blocks" },
-        "soft":    { "hex": "#2c2c2b", "rgb": [44, 44, 43],    "role": "Subtle pills, secondary buttons, hover fills" },
-        "dayband": { "hex": "#30302e", "rgb": [48, 48, 46],    "role": "Grouped date band and soft header strip" },
-        "rule":    { "hex": "#343433", "rgb": [52, 52, 51],    "role": "Hairline dividers and table rules" },
-        "edge":    { "hex": "#4a4a48", "rgb": [74, 74, 72],    "role": "Input borders, outlined buttons, card edges" }
+        "frame":   { "hex": "#171118", "rgb": [23, 17, 24],    "role": "Workspace frame & outer canvas" },
+        "bg":      { "hex": "#1f1820", "rgb": [31, 24, 32],    "role": "Primary canvas and editor background" },
+        "pale":    { "hex": "#281f2a", "rgb": [40, 31, 42],    "role": "Sidebar, secondary surface, cards, alternating table rows" },
+        "soft":    { "hex": "#332736", "rgb": [51, 39, 54],    "role": "Subtle pills, secondary buttons, hover fills" },
+        "dayband": { "hex": "#392c3c", "rgb": [57, 44, 60],    "role": "Grouped date band and soft header strip" },
+        "rule":    { "hex": "#433447", "rgb": [67, 52, 71],    "role": "Hairline dividers and dotted paper grid" },
+        "edge":    { "hex": "#59455e", "rgb": [89, 69, 94],    "role": "Input borders, table outlines, card edges" }
       },
       "text": {
-        "ink":   { "hex": "#e6e5e2", "rgb": [230, 229, 226], "role": "Primary body and heading text" },
-        "dim":   { "hex": "#a3a29d", "rgb": [163, 162, 157], "role": "Muted labels, metadata, icons" },
-        "faint": { "hex": "#73726e", "rgb": [115, 114, 110], "role": "Subtle placeholders and inactive markers" },
+        "ink":   { "hex": "#eee3ec", "rgb": [238, 227, 236], "role": "Primary body and heading text" },
+        "dim":   { "hex": "#a896a6", "rgb": [168, 150, 166], "role": "Muted labels, metadata, icons" },
+        "faint": { "hex": "#7b6b79", "rgb": [123, 107, 121], "role": "Subtle placeholders and inactive markers" },
         "on":    { "hex": "#1f1d1a", "rgb": [31, 29, 26],    "role": "High-contrast ink on blush buttons" }
       },
       "accent": {
@@ -131,8 +277,23 @@
         "pick":   { "hex": "#4d323b", "rgb": [77, 50, 59],    "role": "Key-term highlights and active selections" },
         "ring":   { "hex": "#b27687", "rgb": [178, 118, 135], "role": "Selection rings and soft borders" },
         "tint":   { "hex": "#33242a", "rgb": [51, 36, 42],    "role": "Hero banners, callouts, subtle rose surfaces" },
-        "tab":    { "hex": "#452c35", "rgb": [69, 44, 53],    "role": "Active navigation item pill" },
+        "tab":    { "hex": "#452c35", "rgb": [69, 44, 53],    "role": "Active navigation item pill & table headers" },
         "tabink": { "hex": "#f0bccb", "rgb": [240, 188, 203], "role": "Links, active tab labels, rose ink" }
+      },
+      "highlights": {
+        "rose":   { "hex": "#4d323b", "rgb": [77, 50, 59],  "name": "Blush Rose" },
+        "yellow": { "hex": "#4d401b", "rgb": [77, 64, 27],  "name": "Sunbeam Yellow" },
+        "peach":  { "hex": "#4d331f", "rgb": [77, 51, 31],  "name": "Warm Peach" },
+        "green":  { "hex": "#254030", "rgb": [37, 64, 48],  "name": "Sage Mint" },
+        "teal":   { "hex": "#1d3c3a", "rgb": [29, 60, 58],  "name": "Seafoam Teal" },
+        "blue":   { "hex": "#1f394c", "rgb": [31, 57, 76],  "name": "Sky Blue" },
+        "purple": { "hex": "#392e54", "rgb": [57, 46, 84],  "name": "Sleep Lavender" }
+      },
+      "haloPills": {
+        "h2": { "bg": "#4d2e3a", "ink": "#f5c2d1" },
+        "h3": { "bg": "#4a3c1f", "ink": "#f0cc8b" },
+        "h4": { "bg": "#243b4d", "ink": "#9ecae6" },
+        "h5": { "bg": "#392e52", "ink": "#d2c1f2" }
       },
       "pastels": {
         "blush":    { "hex": "#33242a", "rgb": [51, 36, 42],   "role": "Soft rose card & callout tint" },
@@ -152,7 +313,7 @@
         "iris":     { "hex": "#bdaae2", "rgb": [189, 170, 226], "role": "Bright lavender sleep accent" },
         "sand":     { "hex": "#2e2722", "rgb": [46, 39, 34],    "role": "Warm mocha quote & cite surface" },
         "steelbg":  { "hex": "#222833", "rgb": [34, 40, 51],    "role": "Soft periwinkle note & info surface" },
-        "slatebg":  { "hex": "#25282c", "rgb": [37, 40, 44],    "role": "Cool slate abstract & summary surface" },
+        "slatebg":  { "hex": "#2b2430", "rgb": [43, 36, 48],    "role": "Plum slate abstract & summary surface" },
         "cycle":    { "hex": "#7d4a5b", "rgb": [125, 74, 91],   "role": "Soft cycle / flow bar" }
       },
       "colorFeels": {

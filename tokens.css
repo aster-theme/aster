@@ -1,21 +1,24 @@
-/* Aster Theme — Canonical CSS Design Tokens
+/* Aster Theme — Canonical CSS Design Tokens (v1.1.0)
    https://github.com/aster-theme/aster */
 
 :root {
   color-scheme: light dark;
 
-  --aster-font: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --aster-font-ui:   'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --aster-font-alt:  'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --aster-font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
 
-  /* Surfaces & neutrals */
-  --aster-bg:      light-dark(#ffffff, #191919);
-  --aster-pale:    light-dark(#f7f7f5, #202020);
-  --aster-soft:    light-dark(#f1f1ef, #2c2c2b);
-  --aster-dayband: light-dark(#ecebe8, #30302e);
-  --aster-rule:    light-dark(#e3e2de, #343433);
-  --aster-edge:    light-dark(#d3d2cd, #4a4a48);
-  --aster-ink:     light-dark(#37352f, #e6e5e2);
-  --aster-dim:     light-dark(#6f6e69, #a3a29d);
-  --aster-faint:   light-dark(#98968f, #73726e);
+  /* Default Surface Pair — Petal (Light) & Velvet (Dark) */
+  --aster-frame:   light-dark(#f7efed, #171118);
+  --aster-bg:      light-dark(#fffdfc, #1f1820);
+  --aster-pale:    light-dark(#fcf7f6, #281f2a);
+  --aster-soft:    light-dark(#f9f3f2, #332736);
+  --aster-dayband: light-dark(#f7efed, #392c3c);
+  --aster-rule:    light-dark(#efe5e3, #433447);
+  --aster-edge:    light-dark(#e3d5d2, #59455e);
+  --aster-ink:     light-dark(#453b40, #eee3ec);
+  --aster-dim:     light-dark(#7c7076, #a896a6);
+  --aster-faint:   light-dark(#a3969c, #7b6b79);
 
   /* Blush & rose accent system */
   --aster-btn:    #e6b3c0;
@@ -26,6 +29,34 @@
   --aster-tint:   light-dark(#faeef1, #33242a);
   --aster-tab:    light-dark(#f6e3e8, #452c35);
   --aster-tabink: light-dark(#8f3f57, #f0bccb);
+
+  /* Default Color Feel — Mist (soft, muted, calm) */
+  --aster-love: light-dark(#b56178, #e6b3c0);
+  --aster-rose: light-dark(#cc7b91, #db9cad);
+  --aster-gold: light-dark(#c79244, #dfb97c);
+  --aster-pine: light-dark(#5d87a4, #8fb4cf);
+  --aster-foam: light-dark(#458a85, #86c2bc);
+  --aster-iris: light-dark(#8a74b8, #bdaae2);
+  --aster-sage: light-dark(#448361, #7fb596);
+
+  /* Highlight Colors (7 pastel key-term markers) */
+  --aster-hl-rose:   light-dark(#f7e4e9, #4d323b);
+  --aster-hl-yellow: light-dark(#fff0b8, #4d401b);
+  --aster-hl-peach:  light-dark(#fce2c7, #4d331f);
+  --aster-hl-green:  light-dark(#d7ecd9, #254030);
+  --aster-hl-teal:   light-dark(#d4eeec, #1d3c3a);
+  --aster-hl-blue:   light-dark(#d6eaf7, #1f394c);
+  --aster-hl-purple: light-dark(#e5dcf8, #392e54);
+
+  /* Halo Header Pills (H2–H5) */
+  --aster-halo2-bg: light-dark(#f5dce3, #4d2e3a);
+  --aster-halo2-ink: light-dark(#a84866, #f5c2d1);
+  --aster-halo3-bg: light-dark(#f8e8c4, #4a3c1f);
+  --aster-halo3-ink: light-dark(#9e6b1d, #f0cc8b);
+  --aster-halo4-bg: light-dark(#d7ebf6, #243b4d);
+  --aster-halo4-ink: light-dark(#2b6b92, #9ecae6);
+  --aster-halo5-bg: light-dark(#e6def7, #392e52);
+  --aster-halo5-ink: light-dark(#6f54a3, #d2c1f2);
 
   /* Soft pastel surfaces & Orbit tints */
   --aster-pastel-blush:    light-dark(#faeef1, #33242a);
@@ -88,6 +119,58 @@
   --aster-notion-brown:     light-dark(#9f6b53, #c3a08b);
   --aster-notion-gray:      light-dark(#a6a299, #a3a19b);
   --aster-notion-lightgray: light-dark(#c7c4bd, #7c7a75);
+}
+
+/* Optional Surface Pairs */
+:root[data-surface="cloud"] {
+  --aster-frame:   light-dark(#efeae2, #12141c);
+  --aster-bg:      light-dark(#fffdf9, #181a24);
+  --aster-pale:    light-dark(#f7f3ed, #202330);
+  --aster-soft:    light-dark(#f3eee7, #282c3c);
+  --aster-dayband: light-dark(#efeae2, #2d3245);
+  --aster-rule:    light-dark(#e7e0d8, #34394d);
+  --aster-edge:    light-dark(#d9d0c6, #464d66);
+  --aster-ink:     light-dark(#423c47, #e3e6f2);
+  --aster-dim:     light-dark(#78727f, #949bb5);
+  --aster-faint:   light-dark(#9d96a5, #6c738c);
+}
+
+:root[data-surface="oat"] {
+  --aster-frame:   light-dark(#e7e0d4, #141210);
+  --aster-bg:      light-dark(#f9f6f0, #1b1917);
+  --aster-pale:    light-dark(#f1ece3, #24211e);
+  --aster-soft:    light-dark(#ece6dc, #2e2a26);
+  --aster-dayband: light-dark(#e7e0d4, #34302b);
+  --aster-rule:    light-dark(#ded6c9, #3d3833);
+  --aster-edge:    light-dark(#cec4b5, #524b44);
+  --aster-ink:     light-dark(#3f3b35, #e8e4de);
+  --aster-dim:     light-dark(#756f66, #a19a91);
+  --aster-faint:   light-dark(#999288, #756f68);
+}
+
+:root[data-surface="paper"] {
+  --aster-frame:   light-dark(#f1f1ef, #131312);
+  --aster-bg:      light-dark(#ffffff, #1c1c1b);
+  --aster-pale:    light-dark(#f7f7f5, #222221);
+  --aster-soft:    light-dark(#f1f1ef, #2c2c2b);
+  --aster-dayband: light-dark(#ecebe8, #30302e);
+  --aster-rule:    light-dark(#e3e2de, #343433);
+  --aster-edge:    light-dark(#d3d2cd, #4a4a48);
+  --aster-ink:     light-dark(#37352f, #e6e5e2);
+  --aster-dim:     light-dark(#6f6e69, #a3a29d);
+  --aster-faint:   light-dark(#98968f, #73726e);
+}
+
+/* Optional Gleam Color Feel */
+:root[data-feel="gleam"] {
+  --aster-love:   light-dark(#d4507a, #ff9eb8);
+  --aster-rose:   light-dark(#e06d94, #f58eb2);
+  --aster-gold:   light-dark(#e0932b, #f6c46a);
+  --aster-pine:   light-dark(#2e8bc0, #6ec4f2);
+  --aster-foam:   light-dark(#269e94, #66d9ce);
+  --aster-iris:   light-dark(#8f62d4, #c9a6ff);
+  --aster-sage:   light-dark(#2e9968, #7adca8);
+  --aster-tabink: light-dark(#b83b68, #ffb3c9);
 }
 
 :root[data-theme="light"] { color-scheme: light; }
