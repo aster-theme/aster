@@ -205,7 +205,7 @@ The 10 Notion subject colors used beside subjects in Orbit, Comet, and Obsidian:
 
 ## Design Principles
 
-- **Typography:** Crisp `Inter` (with optional `Lexend`) for UI & long-form reading, paired with `JetBrains Mono` for code, tokens, and tabular numbers.
+- **Typography:** Crisp `Inter` (plus curated sans-serif reading options in Obsidian: `Plus Jakarta Sans`, `IBM Plex Sans`, `Figtree`, `Source Sans 3`, `Geist`, `DM Sans`) for UI & long-form reading, paired with `JetBrains Mono` for code, tokens, and compact micro-apps (Orbit & Comet).
 - **Icons:** Minimal `1.75px`-stroke rounded-cap monochrome outlines matching Orbit and Comet.
 - **Geometry:** Soft rounded corners (`6px`–`16px`), crisp `1px` borders, dashed horizontal dividers, subtle dotted paper canvas, and flat tinted cards with a `4px` left accent bar.
 - **Calm contrast:** Warm blush-porcelain and deep plum-velvet surfaces without harsh glare; soft pastel highlights and depth-coded nested bullets (`● → ○ → ◆ → › → ✦ → –`) for effortless study scanning.
